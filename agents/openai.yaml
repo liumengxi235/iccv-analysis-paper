@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICCV 分析型论文写作"
+  short_description: "从视觉实验提炼核心发现，核对论证边界，设计关键对照并撰写英文论文"
+  default_prompt: "请用 $iccv-analysis-paper 读我的实验和稿件，判断当前证据最能支持什么发现，指出最强的其他解释，给出一个关键对照和可直接使用的英文表述。"
